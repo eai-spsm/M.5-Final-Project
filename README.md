@@ -1,5 +1,7 @@
 # M.5 Final Project — Setup Guide
 
+> Last updated: 2026-10-08
+
 Raspberry Pi 4 robot: 4-motor mecanum drive (2x L298N-style drivers) + plain HSV color-segmentation camera perception (no YOLO/ML — see "Why no YOLO" below).
 
 See [docs/CALIBRATION_REPORT.md](docs/CALIBRATION_REPORT.md) for the full mecanum wiring map, current tuning constants, and the debugging history behind them (including the power-supply/brownout issue below).
